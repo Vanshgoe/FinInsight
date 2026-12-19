@@ -1,0 +1,8 @@
+.env
+.venv/
+data/raw/*.pdf
+__pycache__/
+*.pyc
+*.pyo
+eval/results/
+data/raw/
